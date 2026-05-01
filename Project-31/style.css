@@ -1,0 +1,64 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(26, 26, 26);
+    font-family: "Baloo Tamma 2", cursive;
+}
+
+.m-heading {
+    font-family: "Roboto Slab", serif;
+}
+
+.navigation-link {
+    border: 2px solid transparent;
+}
+
+.navigation-link:hover {
+    text-decoration: none;
+    border-bottom: 2px solid rgb(255, 211, 15);
+    transition: 0.5s ease;
+}
+
+.m-heading {
+    font-family: "Roboto slab", serif;
+}
+
+.text-white {
+    color: rgb(255, 255, 255);
+}
+
+.main-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items:first baseline;
+    background-image: url('steak-fry-banner-free-space-text-mockup-fast-food-top-view-empty-professional-phonography-photo.jpg');
+    background-attachment:scroll;
+    background-repeat: no-repeat;
+}
+
+        
+h2.u {
+    color: rgb(252, 151, 0);
+    font-size: 30px;
+     text-indent: 170px;
+}
+        
+h2.w {
+    color: rgb(255, 153, 0);
+    font-size: 30px;
+    text-indent: 500px;
+}
+        
+h3.i {
+    color: beige;
+    text-indent: 50px
+}
+
+h3 {
+    color: beige;
+    font-size: 27px;
+
+}
